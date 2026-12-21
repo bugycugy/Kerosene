@@ -1,4 +1,4 @@
-# Kerosene
+# Kerosene v0.14.2-alpha
 
 [English](README.md) | **Türkçe**
 
@@ -14,7 +14,7 @@
   <a href="https://www.youtube.com/watch?v=_8GTZNQ_laI"><b>▶ Tanıtım videosunu izle</b></a>
 </p>
 
-<p align="center"><b>ViceHook</b> üzerine kurulu, <b>GTA VI</b> için ücretsiz ve açık kaynaklı bir hikâye modu menüsü.</p>
+<p align="center"><b>ViceHook</b> üzerine kurulu, <b>GTA VI</b> için ücretsiz, açık kaynaklı bir hikâye modu menüsü.</p>
 
 <p align="center">
   <b><a href="https://kerosene.gg/download/">İndir</a></b> · <a href="https://kerosene.gg">kerosene.gg</a> · <a href="https://kerosene.gg/docs/">Belgeler</a> · <b>Kaynak:</b> <a href="https://github.com/ACDevkit/Kerosene">GitHub</a> (yansı: <a href="https://git.kerosene.gg/ACDevKit/Kerosene">git.kerosene.gg</a>)
@@ -24,31 +24,18 @@
   <b>Topluluk:</b> <a href="https://discord.gg/sDN7XhsYy7">Discord</a> · <a href="https://fluxer.gg/FzUNNmdM">Fluxer</a> · <a href="https://www.youtube.com/@GetKerosene">YouTube</a> · <a href="https://x.com/KEROSENEGG">X</a>
 </p>
 
-> Bu sayfa Türkçe özet rehberdir; sürüm numarası ve "yenilikler" listesi içermez, bu yüzden her sürümde değişmez. Güncel sürüm, yenilikler ve katkı verenler için [değişiklik günlüğüne](CHANGELOG.md) bak. Ayrıntılı ve en güncel bilgi her zaman [İngilizce README](README.md) dosyasındadır.
-
-## Kerosene nedir?
-
-Kerosene, GTA VI'ın hikâye modunda oyun içinden açtığın bir menüdür: karakter ve kıyafet değiştirme, silah ve araç özelleştirme, her şeyi oluşturma, ışınlanma, hava ve zaman, kamera araçları ve çok daha fazlası. Ücretsizdir, MIT lisanslıdır ve kaynağı açıktır. Çevrimiçi oyuna dokunmaz.
-
-| Soru | Cevap |
-|---|---|
-| **Ne?** | GTA VI için hikâye modu menüsü ve hile aracı |
-| **Kim için?** | Oyunu uyumlu bir emülatörde oynayan herkes |
-| **Nerede çalışır?** | GTA VI 1.0.2.1 (Xbox Series sürümü); Windows ve Linux (Wine, Proton, Steam Deck) |
-| **Nasıl kurulur?** | Zip'i indir, `install.bat` dosyasını çalıştır (aşağıda) |
-| **Ne zaman güncellenir?** | Yeni sürümde `update.bat` ile; ayarların ve kayıtların korunur |
-| **Neden güvenli?** | Kaynak kod açıktır, oyun dosyası içermez ve yalnızca hikâye modunda çalışır |
-
 ## Hangi dosyayı indirmeliyim?
 
-Oynadığın emülatöre uygun zip'i seç:
+Kerosene, GTA VI 1.0.2.1 (Xbox Series sürümü) üzerinde çalışır. Oynadığın emülatöre uygun zip'i seç:
 
 | Oynadığın emülatör | İndirilecek dosya |
 |---|---|
 | **larp** ve çatalları (GIMZZY'nin sürümü, larp-amd, larp-more-better, Nerr, MiniXS, LarpCity, bandaid), **Vodka**, **vodka-rdna**, **SHADDER** | [kerosene.gg/download](https://kerosene.gg/download/) adresindeki `Kerosene-<version>-larp.zip` |
 | **VIctory**, **foxhound**, **Ocean Drive**, **darner** | [`Kerosene-<version>-victory-darner.zip`](https://kerosene.gg/download/victory-darner) |
 
-Emin değil misin? İkisinden birini indirip `install.bat` dosyasını çalıştır: oyununu bulur, yanlış zip'i indirdiysen sana söyler.
+Emin değil misin? İkisinden birini indirip `install.bat` dosyasını çalıştır: oyununu bulur, yanlış zip ise sana söyler.
+
+Her sürümün tüm değişiklikleri, katkı verenlerle birlikte ve eski sürümler: [değişiklik günlüğü](CHANGELOG.md).
 
 ## Kurulum ve güncelleme
 
@@ -79,36 +66,40 @@ Vodka'da oyunu Americas Launcher'dan değil, Vodka'nın kendi başlatıcısında
 
 ## Özellikler
 
-- **Oyuncu:** Tanrı Modu, can yenilenmesi, zırh, Ragdoll Yok, Araçtan Fırlama Yok, Koşu Hızı, İç Mekânda Depar, Süper Zıplama,
-  Sınırsız Odak, görünmezlik, aranma seviyesi (kilitlenebilir), Şüphe, Suç Profili, Antrenman Seviyeleri, İlişki,
-  Karakter Değiştirme, Noclip, Birinci Şahıs, nakit ve BuckMe
-- **Model Değiştirici:** oyundaki NPC'lerden ve hayvanlardan herhangi biri ol (saldırma, zıplama, çağırma ve uçma
-  kontrolleriyle); Görünümüne Bürün, En Yakın NPC Olarak Oyna / Kopyala, Kayıtlı NPC'ler, Kayıtlı Karakter Görünümleri,
-  Karakteri Geri Yükle
-- **Gardırop:** Jason, Lucia ve her NPC için oyunun tüm giysi kataloğu, ayrıca NPC'lere özel parçalar; birebir kaydedilen
-  kıyafet setleri, kayıtta kalan değişiklikler, Karakter Görünümleri, Her Şeyi Çıkar, Vücut Katmanları, Vücut Şekli (EXP)
-- **Silahlar:** oyundaki her silah ve benzersiz varyantları, resimleriyle; Silahları Özelleştir (her parça, yüzey işlemi,
-  renk ve kamuflaj); Kayıtlı Silahlar ve Ekipman Setleri; Saçılma Yok ve Geri Tepme Yok, sınırsız mermi, Nişan Yardımı,
-  patlayıcı / yakıcı mermiler, tek vuruşta öldürme
-- **Araçlar:** gerçek adlarıyla tüm modeller, oyundan gelen resimleriyle; her sürüm ve hazır ayar (polis, taksi,
-  cankurtaran...); her yuva, parça ve jant stiliyle bir Modifiye Dükkânı; Jant ve Lastik, Kayıtlı Araçlar, Fren Gücü,
-  onarım ve performans, özel boya, nitro, Polis Sireni, Otomatik Sürüş, Yol Tutuş, Araç Zıplaması, yakıt ve anahtarlar.
-  **Aktarma ve Ses:** manuel vites ve debriyaj, kalkış kontrolü, çekiş ve denge kontrolü, egzoz patlamaları ve Burble,
-  bir devir saati
-- **Oluşturucu:** seni takip eden ve senin için savaşan araçlar, NPC'ler ve korumalar; Hash ile Oluştur: oyundaki
-  her şeyi hash'i ya da adıyla oluştur; Eşya Oluşturucu: STAKS kartları, hazineler, dergiler, kitaplar, değerli eşyalar
-  ve hikâye eşyaları
-- **Işınlanma:** hedef noktası, adlandırılmış yerler, kayıtlı noktalar, koordinatlar ve geri alma; her zaman yere iner
+- **Oyuncu:** Tanrı Modu, can yenilenmesi, zırh, tüketilebilirler, Ragdoll Yok, Araçtan Fırlama Yok, 5 kata kadar Koşu Hızı,
+  İç Mekânda Depar, Patlayıcı İnişli Süper Zıplama, Sınırsız Odak, görünmezlik, aranma seviyesi (6 yıldıza kadar,
+  kilitlenebilir), Şüphe, Suç Profili, Antrenman Seviyeleri, İlişki, Karakter Değiştirme, Noclip, Birinci Şahıs,
+  nakit ve BuckMe
+- **Model Değiştirici:** 2.540 NPC'den herhangi biri ol, aralarında 304 hayvan (saldırma, zıplama, çağırma ve uçma
+  kontrolleriyle); Görünümüne Bürün, En Yakın NPC Olarak Oyna veya Kopyala, Kayıtlı NPC'ler, Kayıtlı Karakter
+  Görünümleri, Karakteri Geri Yükle
+- **Gardırop:** Jason, Lucia ve her NPC için oyunun 6.311 parçalık tüm kataloğu, ayrıca 10.001 NPC parçası (polis,
+  SWAT ve askerî teçhizat, tuhaf maskeler, hayvan kostümleri); birebir kaydedilen kıyafetler, kayıtta kalan
+  değişiklikler, Hepsini Gardıroba Ekle, Karakter Görünümleri, Her Şeyi Çıkar, Vücut Katmanları, Vücut Şekli (EXP)
+- **Silahlar:** 130 silahın tamamı ve 130 benzersiz varyantı, resimleriyle; Silahları Özelleştir (her parça, yüzey
+  işlemi, renk ve kamuflaj; istatistikler ve oyunun kendi hazır ayarlarıyla); Kayıtlı Silahlar ve Ekipman Setleri
+  (her biri 200, birebir kaydedilir); Saçılma Yok ve Geri Tepme Yok, sınırsız mermi, Nişan Yardımı, patlayıcı ve
+  yakıcı mermiler, tek vuruşta öldürme
+- **Araçlar:** 327 modelin tamamı gerçek adlarıyla, her biri oyundan gelen resmiyle, her sürüm ve hazır ayar
+  (polis, taksi, cankurtaran...); her yuva, parça ve jant stiliyle bir Modifiye Dükkânı; Jant ve Lastik, Kayıtlı
+  Araçlar (200'e kadar), Fren Gücü, onarım ve performans, özel boya, nitro, Polis Sireni, Otomatik Sürüş, Yol Tutuş,
+  Araç Zıplaması, yakıt ve anahtarlar. **Aktarma ve Ses:** manuel vites ve debriyaj, kalkış kontrolü, çekiş ve denge
+  kontrolü, egzoz patlamaları ve burble, bir devir saati
+- **Oluşturucu:** araçlar, NPC'ler ve seni takip edip senin için savaşan korumalar; Hash ile Oluştur: oyundaki her şeyi
+  hash'i ya da adıyla oluştur; Eşya Oluşturucu'nun 1.627 eşyası (STAKS kartları, hazineler, dergiler, kitaplar,
+  değerli eşyalar, hikâye eşyaları)
+- **Işınlanma:** hedef noktasına veya adlandırılmış 1.414 yere, kayıtlı noktalara, koordinatlara ve geri alma; her
+  zaman yere iner
 - **Dünya:** zaman ve her hava türü, yağan kar (EXP), Oyun Havasını Düzelt, Yasak Bölge Yok (EXP), Alanı Temizle,
   Haritayı Aç, trafik ve NPC yoğunluğu, ayaklanmalar, yerçekimi
 - **Yönetmen araçları:** serbest kamera, Hayalet Gözlemci, Temiz Kayıt Modu, ağır çekim, hız göstergesi, ESP ve mini
-  harita işaretleri, animasyonlar, NPC İnceleme
-- **Spooner:** nesneleri, araçları ve NPC'leri serbest kameradan yerleştir, sürükle, döndür, dondur ve iliştir;
-  aramalı nesne tarayıcısı; kolla da çalışır
+  harita işaretleri, 1.424 animasyon, NPC İnceleme
+- **Spooner:** nesneleri, araçları ve NPC'leri serbest kameradan yerleştir, sürükle, döndür, dondur ve iliştir; yaklaşık
+  4.800 nesnenin ve her araç ile NPC'nin bulunduğu aramalı bir tarayıcı; kolla da çalışır
 - **Kum Havuzu:** Hortum, Kara Delik ve Araç Silahı'ndan Süper Yumruk, Telekinezi, Meteor Yağmuru ve Zombi Modu'na
-  kadar onlarca oyuncak
+  kadar 24 oyuncak
 - **Menü:** Tümünde Ara (menüdeki her şeyi yazarak bul), Favoriler, Seçenekleri Hatırla, Tuş Atamaları, klavyede veya
-  kolda kısayol tuşları, birçok dil, temalar, eklentiler, Atölye ve Kerosene'i Sıfırla
+  kolda kısayol tuşları, 11 dil, temalar, eklentiler, Atölye ve Kerosene'i Sıfırla
 
 Her özellik ve durumu: [docs/FEATURES.md](docs/FEATURES.md) ve [kerosene.gg](https://kerosene.gg/#status).
 Rozet yok = oyunda denetlendi; **EXP** = oyunda henüz doğrulanmamış oyun fonksiyonları üzerine kuruldu (Ayarlar >
